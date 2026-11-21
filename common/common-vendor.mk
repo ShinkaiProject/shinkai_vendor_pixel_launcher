@@ -12,6 +12,8 @@ PRODUCT_PACKAGES += \
     WeatherPixelPrebuilt_10006113 \
     NexusLauncherRelease
 
+PRODUCT_DEXPREOPT_SPEED_APPS += NexusLauncherRelease
+
 ifeq ($(TARGET_IS_TABLET),true)
 
 PRODUCT_PACKAGES += \
